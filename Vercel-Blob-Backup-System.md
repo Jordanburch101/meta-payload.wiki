@@ -1,5 +1,3 @@
-# Vercel Blob Backup System
-
 This documentation covers the automated backup system that transfers data from Vercel Blob Storage to Dropbox for secure, redundant storage.
 
 ## Overview
