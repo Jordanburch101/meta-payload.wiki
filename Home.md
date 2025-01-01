@@ -11,8 +11,8 @@ Meta-Payload is a powerful starter template that combines Payload CMS with Next.
 ## Documentation
 
 ### Backup Systems
-- [Turso Database Backup](Turso-Database-Backup)
-- [Vercel Blob Backup](Vercel-Blob-Backup)
+- [Turso Database Backup](Turso-Database-to-Dropbox-Backup-System)
+- [Vercel Blob Backup](Vercel-Blob-Backup-System)
 
 ## Core Technologies
 
