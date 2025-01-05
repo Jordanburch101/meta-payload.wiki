@@ -1,5 +1,3 @@
-# Welcome to Meta-Payload Wiki
-
 ## Overview
 Meta-Payload is a powerful starter template that combines Payload CMS with Next.js 15, designed for building modern, scalable web applications. It integrates best-in-class technologies including Turso (SQLite) for database management, Supabase Storage for media handling, PostHog for analytics, and Sentry for monitoring.
 
